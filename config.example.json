@@ -1,0 +1,20 @@
+{
+  "example.com": {
+    "forgot_password_url": "https://example.com/forgot-password",
+    "username_locator": "input#username",
+    "submit_locator": {
+      "strategy": "css",
+      "value": "button[type=submit]"
+    },
+    "confirmation_locator": "div.alert-success",
+    "confirmation_text": "Wir haben Ihnen eine E-Mail gesendet",
+    "email_subject_keywords": ["example", "passwort"],
+    "email_link_pattern": "https://example.com/reset/\\S+",
+    "password_field_locator": "input#new_password",
+    "confirm_password_field_locator": "input#confirm_password",
+    "finalize_locator": {
+      "strategy": "xpath",
+      "value": "//button[contains(@class, 'save-password')]"
+    }
+  }
+}
